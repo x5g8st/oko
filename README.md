@@ -26,3 +26,7 @@ Ezután: http://127.0.0.1:8000. Az `index.html` közvetlenül is megnyitható. A
 2. Jóvá kell hagyni az adatkezelési tájékoztatót, a fogadócsatornát, a hozzáféréseket és a megőrzési időt. A későbbi szerveroldal feladata a validáció, visszaélésvédelem és idempotencia. Sikeres beküldést csak igazolt fogadás után szabad megjeleníteni.
 3. Stabil éles domain és jóváhagyott állítások esetén adható hozzá canonical, sitemap és valódi szolgáltatóhoz kötött strukturált adat. EN/DE útvonalak csak ellenőrzött fordítással, külföldi szolgáltatás csak igazolt vállalással.
 4. Mobil- és asztali végponttól végpontig tartó teszt után, jóváhagyással kapcsolható be a beküldés és az indexelés.
+
+## Arculati szabály
+
+A VIPACH szerkesztett arányai adják a ritmust (1160 px-es fő sín, 64 karakter körüli szövegmérték, fluid serif címsor, sans-serif felületi tipográfia, vékony elválasztók, 60 px-es fejléc). Kiindulás: a VIPACH `css/style.css`, `css/spontan-editorial.css` és `css/public-links.css` állományai az `a7a75bc` revízióban. A sötétkék, acélszürke és sárgaréz paletta, valamint a vektoros műszaki rajz az OKO-hoz készült; nem VIPACH márkaeszköz. A főoldal, a helyzetoldalak és az űrlap ugyanazt a helyi CSS-t használják.

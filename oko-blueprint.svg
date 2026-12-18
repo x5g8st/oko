@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#adbfcc" stroke-opacity=".16"/></pattern>
+    <linearGradient id="wash" x1="0" x2="1"><stop stop-color="#14283f" stop-opacity="0"/><stop offset="1" stop-color="#33516a" stop-opacity=".55"/></linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#wash)"/>
+  <rect width="600" height="420" fill="url(#grid)"/>
+  <g fill="none" stroke="#c8d6df" stroke-opacity=".56" stroke-width="1.25" stroke-linejoin="round">
+    <path d="m93 309 291-164 151 85-290 168zM93 287l291-164 151 85v22M93 287v22m0-22 152 85 290-164m-290 164v26"/>
+    <path d="m153 281 219-124 116 65-218 125zM153 281v-85l219-124 116 66v84M153 196l117 66 218-124m-218 124v85M372 72v85"/>
+    <path d="m176 268 73 41v-58l-73-41zm18 10v-59m18 69v-59m18 69v-59m56 74 185-106v-46L286 266zm25-14v-46m27 30v-46m27 30v-46m26 31v-46m27 30v-46m27 31v-46"/>
+    <path d="m209 177 116 65m-54-101 116 65m-57-99 116 66"/>
+    <path stroke-dasharray="4 6" d="M153 195H99m273-124V41m116 96h55m-55 86h55m-273 125v45m227-257v86M93 309H50m333-185V81"/>
+  </g>
+  <g fill="none" stroke="#ead4a6" stroke-opacity=".83" stroke-width="1.4">
+    <path d="M543 138v84m-5-84h10m-10 84h10M153 164l220-124m-223 119 6 10m213-134 7 11"/>
+    <path d="M155 195h11m-5-5v10m318 25h11m-5-5v10M263 346h11m-5-5v10"/>
+  </g>
+</svg>
