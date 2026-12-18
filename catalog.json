@@ -1,0 +1,310 @@
+[
+  {
+    "id": "beazas",
+    "helyzet": "Beázik az épület",
+    "rovid": "Külön kell megfogni a mostani kárt és megtalálni, honnan jut be a víz.",
+    "csoport": "Kárenyhítés és javítás",
+    "lehetosegek": [
+      "Azonnali kárenyhítés és az érintett terület állapotfelmérése.",
+      "A tartós javítás tervezése tetőnél, szigetelésnél vagy vízelvezetésnél."
+    ],
+    "kerdes": "Mi látszik most?",
+    "valaszok": [
+      "Most is bejut a víz",
+      "Csak eső után jelentkezik",
+      "Korábbi javítás után újra előjött"
+    ],
+    "kapcsolodo": [
+      "kar",
+      "teto",
+      "hiba"
+    ],
+    "kovetkezo": "Kezdje a kárenyhítéssel, majd külön egyeztessen a hiba okának feltárásáról.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "hiba",
+    "helyzet": "Leállt valami a telephelyen",
+    "rovid": "Egy műszaki hiba megakasztotta a munkát, vagy rövidesen fennakadást okozhat.",
+    "csoport": "Műszaki hibák",
+    "lehetosegek": [
+      "Víz- és lefolyóhiba, dugulás, kisebb épületgépészeti javítás.",
+      "Villamos, gépészeti vagy hidraulikai probléma külön szakági ellenőrzéssel.",
+      "Eseti kiszállás és hibafelmérés egyeztetése."
+    ],
+    "kerdes": "Melyik rendszer érintett?",
+    "valaszok": [
+      "Víz vagy lefolyó",
+      "Villamos rendszer",
+      "Gépészet vagy hidraulika",
+      "Egyéb épülethiba"
+    ],
+    "kapcsolodo": [
+      "kar",
+      "karbantartas",
+      "beazas"
+    ],
+    "kovetkezo": "Az első egyeztetésen adják meg az érintett rendszert és hogy a munka jelenleg folytatható-e.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "karbantartas",
+    "helyzet": "Ne a következő hiba döntsön",
+    "rovid": "Szeretne előre tervezni, mielőtt egy apró hiba üzemszünetté válik.",
+    "csoport": "Tervszerű karbantartás",
+    "lehetosegek": [
+      "Állapotfelmérés és feladatlista prioritással.",
+      "Megelőző épület- és gépészeti karbantartás tervezett időablakban.",
+      "Dokumentált átadás, havi keret vagy 90 napos próba, külön megállapodással."
+    ],
+    "kerdes": "Mi lenne most a leghasznosabb?",
+    "valaszok": [
+      "Egyszeri állapotfelmérés",
+      "Visszatérő karbantartás",
+      "Kapacitáspróba 90 napra"
+    ],
+    "kapcsolodo": [
+      "hiba",
+      "legtechnika",
+      "felujitas"
+    ],
+    "kovetkezo": "Kérjen állapotfelmérést vagy próbaidőszakot pontos feladatlistával és átadási mércével.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "legtechnika",
+    "helyzet": "Gond van a levegővel vagy a szellőzéssel",
+    "rovid": "Visszatérő szag, por, eltömődő szűrő vagy nehezen tisztítható légcsatorna.",
+    "csoport": "Légtechnika és tisztítás",
+    "lehetosegek": [
+      "Légkezelők, szűrők és légcsatornák állapotfelmérése.",
+      "Ipari vagy bontás nélküli, gépi tisztítás lehetőségének vizsgálata.",
+      "Ellenőrzött terű munkáknál belépési feltételek és átadási dokumentáció egyeztetése."
+    ],
+    "kerdes": "Melyik környezet érintett?",
+    "valaszok": [
+      "Irodai klíma vagy légkezelő",
+      "Üzemi légcsatorna vagy szűrő",
+      "Ellenőrzött környezet"
+    ],
+    "kapcsolodo": [
+      "karbantartas",
+      "hiba",
+      "telephely"
+    ],
+    "kovetkezo": "Tisztázzák a hozzáférést, az üzemi időablakot és az átvételi kritériumot.",
+    "korlat": "Ellenőrzött térben csak jóváhagyott eljárással és igazolt feltételek mellett vállalható munka. Az igényfelmérés nem egészségügyi minősítés.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "felujitas",
+    "helyzet": "Felújítana, de nem állhat le az üzem",
+    "rovid": "Az épületnek működnie kell, miközben szakaszonként elkészülnek a munkák.",
+    "csoport": "Kivitelezés működés mellett",
+    "lehetosegek": [
+      "Iroda, mosdó és közös terek szakaszolt felújítása, burkolás és betonozás.",
+      "Tető, szigetelés, szökőkút, rézműves és vízszerelési munkák felmérése.",
+      "Légkezelő vagy hidraulikai rendszer átalakításának tervezése szakáganként."
+    ],
+    "kerdes": "Mi az elsődleges korlát?",
+    "valaszok": [
+      "Nem állhat le a munka",
+      "Csak szűk idősávban dolgozhatnak",
+      "Ügyfélforgalom mellett kell megoldani"
+    ],
+    "kapcsolodo": [
+      "teto",
+      "legtechnika",
+      "karbantartas"
+    ],
+    "kovetkezo": "Egyeztessenek szakaszokra, hozzáférésre és átvételi pontokra bontott tervet.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "hr",
+    "helyzet": "Nincs elég ember a műszakra",
+    "rovid": "Átmeneti létszám kell, vagy hosszú távra venne fel kollégát? Nem ugyanaz a két helyzet.",
+    "csoport": "Munkaerő és műszak",
+    "lehetosegek": [
+      "Átmeneti kapacitásnál munkaerő-kölcsönzés feltételeinek tisztázása.",
+      "Saját állományba történő felvételnél közvetítés külön egyeztetéssel.",
+      "Betanítás, műszakrend, szállás és munkába járás külön igényként."
+    ],
+    "kerdes": "Mire van elsőként szüksége?",
+    "valaszok": [
+      "Átmeneti műszaklétszám",
+      "Tartós felvétel saját állományba",
+      "Szállás vagy munkába járás",
+      "Mindkét foglalkoztatási lehetőséget összevetném"
+    ],
+    "kapcsolodo": [
+      "telephely",
+      "karbantartas"
+    ],
+    "kovetkezo": "Tisztázzák a létszámot, a munka tényleges irányítását és a betanítás idejét.",
+    "korlat": "A két foglalkoztatási forma feltételei eltérnek; jogosultság és kapacitás igazolása szükséges. Ez nem állásjelentkezés.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "telephely",
+    "helyzet": "Új telephelyet vagy raktárt indít",
+    "rovid": "Egy indulási határidőhöz kell összehangolni a műszaki feladatokat és az emberi kapacitást.",
+    "csoport": "Üzemindítás és logisztika",
+    "lehetosegek": [
+      "Telephelyi readiness-felmérés: műszaki feladatok, hozzáférés, átvétel.",
+      "Műszak, betanítás, szállás és munkába járás egyeztetése.",
+      "Üzemeltetési szolgáltatások összehangolása, hatáskörök tisztázása."
+    ],
+    "kerdes": "Hol tart az indulás?",
+    "valaszok": [
+      "Helyszíni felmérés előtt",
+      "Kivitelezés vagy beköltözés alatt",
+      "Indulás közelében"
+    ],
+    "kapcsolodo": [
+      "hr",
+      "felujitas",
+      "karbantartas"
+    ],
+    "kovetkezo": "Készítsenek közös indulási sorrendet, külön felelőssel minden feladatra.",
+    "korlat": "Ez az útvonal nem ajánl saját raktárkapacitást, fuvarozást vagy garantált munkaerőt.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "premium",
+    "helyzet": "Kényes helyszínen kell javítani",
+    "rovid": "Szállodában, kulturális térben vagy igényes ingatlanban úgy kell dolgozni, hogy az ügyfélforgalom és a berendezés ne sérüljön.",
+    "csoport": "Diszkrét üzemeltetés",
+    "lehetosegek": [
+      "Diszkrét javítás és megelőző karbantartás.",
+      "Felületvédelem, munkaterület-leválasztás és egyeztetett időablak.",
+      "Dokumentált átadás, ha a helyszín engedélyezi a fotózást."
+    ],
+    "kerdes": "Mi igényel külön figyelmet?",
+    "valaszok": [
+      "Vendégforgalom vagy privát szféra",
+      "Értékes felület vagy berendezés",
+      "Korlátozott hozzáférés"
+    ],
+    "kapcsolodo": [
+      "hiba",
+      "felujitas",
+      "legtechnika"
+    ],
+    "kovetkezo": "Tisztázzák a hozzáférést, a felületvédelmet, a fotózás és a felelősség határait.",
+    "korlat": "A biztosítás és a diszkréciós szabályok körét az adott helyszínre kell igazolni.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "egyeb",
+    "helyzet": "Nem tudom, melyik illik rám",
+    "rovid": "Nem kell ismernie a műszaki nevét. Elég, ha leírja, mi változott vagy mi nem működik.",
+    "csoport": "Egyedi igény",
+    "lehetosegek": [
+      "A tünet és az üzemi hatás elkülönítése.",
+      "A lehetséges szakág vagy kapcsolódó feladatok azonosítása."
+    ],
+    "kerdes": "Mi okozza most a legnagyobb gondot?",
+    "valaszok": [
+      "Akadályozza a napi munkát",
+      "Romlik, de még kezelhető",
+      "Előre szeretnék felkészülni"
+    ],
+    "kapcsolodo": [
+      "hiba",
+      "karbantartas",
+      "felujitas",
+      "hr",
+      "legtechnika"
+    ],
+    "kovetkezo": "Írja le, mit lát, mióta tart és mit akadályoz. A szakágat ezután lehet pontosítani.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": true,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "kar",
+    "helyzet": "Sürgős műszaki gond",
+    "rovid": "A cél az, hogy a kár ne nőjön tovább. Ez a felület nem indít kiszállást.",
+    "csoport": "Kárenyhítés",
+    "lehetosegek": [
+      "A káresemény és az érintett rendszerek rövid leírása.",
+      "A helyszíni üzemeltető vagy szerződött ügyelet értesítése a saját szabályaik szerint.",
+      "A kárenyhítés és a tartós javítás szétválasztása."
+    ],
+    "kerdes": "Mi történt?",
+    "valaszok": [
+      "Beázás vagy vízkár",
+      "Kiesett egy telephelyi rendszer",
+      "Más sürgős épülethiba"
+    ],
+    "kapcsolodo": [
+      "beazas",
+      "hiba",
+      "teto"
+    ],
+    "kovetkezo": "Veszélyben hívja a 112-t; más sürgős esetben keresse a helyszín ügyeletét. Ez a felület nem küld riasztást.",
+    "korlat": "Nincs ezen az oldalon aktív ügyelet, automatikus riasztás vagy garantált kiszállás.",
+    "kiemelt": false,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  },
+  {
+    "id": "teto",
+    "helyzet": "Visszatér a tetőhiba",
+    "rovid": "A foltozás után újra beázik? A tartós javítás előtt először a kiváltó okot kell megérteni.",
+    "csoport": "Tető és vízszigetelés",
+    "lehetosegek": [
+      "Lapostető, csomópontok, szigetelés és vízelvezetés felmérése.",
+      "Javítási terv és hozzáférés egyeztetése."
+    ],
+    "kerdes": "Volt már javítás?",
+    "valaszok": [
+      "Igen, rövid ideig segített",
+      "Még nem volt",
+      "Nem tudom"
+    ],
+    "kapcsolodo": [
+      "beazas",
+      "kar",
+      "felujitas"
+    ],
+    "kovetkezo": "Kérjen okfeltárást, majd a leletre épülő javítási javaslatot.",
+    "korlat": "A feladat köre, a rendelkezésre állás és a szerződő vállalkozás külön egyeztetendő.",
+    "kiemelt": false,
+    "terulet": "HU",
+    "szolgaltato": null,
+    "allapot": "egyedi egyeztetés"
+  }
+]
