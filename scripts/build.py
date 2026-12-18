@@ -26,7 +26,7 @@ assert all(r['allapot']=='egyedi egyeztetés' for r in rows), 'Different release
 byid={r['id']:r for r in rows}
 assert all(set(r['kapcsolodo'])<=byid.keys() and r['id'] not in r['kapcsolodo'] for r in rows)
 def tile(r,i):
-    return f"""<li><a class="tile" href="helyzet/{e(r['id'])}.html"><span class="num" aria-hidden="true">{i:02}</span><h3>{e(r['helyzet'])}</h3><p>{e(r['rovid'])}</p><span class="arrow" aria-hidden="true">↗</span></a></li>"""
+    return f"""<li><a class="tile" href="helyzet/{e(r['id'])}.html"><span class="num" aria-hidden="true">{i:02}</span><h3>{e(r['helyzet'])}</h3><p>{e(r['rovid'])}</p><svg class="arrow" aria-hidden="true" viewBox="0 0 16 16" width="17" height="17"><path d="M4 12 12 4M5 4h7v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>"""
 cards=''.join(tile(r,i) for i,r in enumerate(rows,1) if r.get('kiemelt'))
 write('index.html',page('', 'Mi akadályozza a munkát a telephelyén?', 'Telephelyi műszaki problémák, karbantartás, felújítás és munkaerőigény. Válasszon helyzetet, és állítsa össze az egyeztetési összefoglalót.',f"""
 <section class="hero"><p class="eyebrow">01 / VÁLLALATI IGÉNYFELMÉRÉS</p><h1>Mi akadályozza a munkát a telephelyén?</h1><p class="lead">Nem kell tudnia, melyik szakembert hívja. Válassza ki, mi történik, és az OKO segít összerakni, mit kell tisztázni az első egyeztetéshez.</p><div class="actions"><a class="button" href="#helyzetek">Kiválasztom a helyzetet <span aria-hidden="true">↓</span></a><a class="button secondary" href="helyzet/kar.html">Sürgős műszaki gondom van</a></div></section>
